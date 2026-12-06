@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.aidemos/catalogue",
-  "title": "FutureSmart AI Demos",
-  "description": "Search evidence-backed AI-tool reviews, rankings, use cases, comparisons & toolkits (read-only).",
-  "version": "2.0.0",
-  "websiteUrl": "https://aidemos.com",
+  "title": "AI Demos Research",
+  "description": "Search independent AI product benchmarks, compare tested outcomes, and read original evidence.",
+  "version": "3.0.0",
+  "websiteUrl": "https://aidemos.com/docs/mcp",
   "remotes": [
     {
       "type": "streamable-http",
