@@ -1,5 +1,8 @@
 # AI Demos Research MCP
 
+**Working here with a coding agent? Attach [aidemos-workspace](https://github.com/FutureSmart-AI/aidemos-workspace) as well; it is compulsory.** It gives the agent
+the platform rules, the current system overview, the backlog and past decisions. No access? Ask Pradip.
+
 Search published AI product benchmarks, compare tested products and retrieve the actual evidence behind a finding. The server provides four read-only tools. Public reads are anonymous.
 
 | Environment | Streamable HTTP |
